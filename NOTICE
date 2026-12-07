@@ -1,0 +1,15 @@
+Practical Agent Skills — public distribution edition
+
+This distribution includes third-party skills:
+
+- skills/frontend-design: distributed under its included Apache License 2.0.
+- skills/skill-creator: distributed under its included Apache License 2.0;
+  Copyright 2026 Anthropic, PBC. The original notice is retained in LICENSE.txt.
+
+The upstream skills project is available at https://github.com/anthropics/skills.
+The inclusion of upstream content does not imply endorsement.
+
+Changes in this distribution are described in CHANGES.md. Removing suite branding,
+renaming skills, and replacing private environment examples do not remove the
+license obligations attached to third-party material. Individual license files
+are part of each standalone skill and must accompany redistribution.

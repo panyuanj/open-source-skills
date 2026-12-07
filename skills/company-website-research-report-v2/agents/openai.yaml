@@ -1,0 +1,4 @@
+interface:
+  display_name: "Company Website Research"
+  short_description: "Research public websites into evidence-based reports"
+  default_prompt: "Use $company-website-research-report-v2 to research this company website and generate a Chinese report and URL inventory."

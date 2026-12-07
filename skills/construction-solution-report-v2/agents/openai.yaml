@@ -1,0 +1,4 @@
+interface:
+  display_name: "Construction Solution Report"
+  short_description: "Turn confirmed business issues into delivery plans"
+  default_prompt: "Use $construction-solution-report-v2 to create 04-建设方案.md from the confirmed business understanding and approved capability materials."

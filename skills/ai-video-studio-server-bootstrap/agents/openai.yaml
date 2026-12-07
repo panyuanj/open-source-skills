@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Video Studio Restore"
+  short_description: "Restore a video studio from a verified backup"
+  default_prompt: "Use $ai-video-studio-server-bootstrap to plan and verify restoration of this AI video studio from the supplied backup manifest."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quotation Analysis Report"
+  short_description: "Estimate scope, effort, cost and internal pricing"
+  default_prompt: "Use $quotation-analysis-report-v2 to create the internal confidential 10-报价分析报告.md using this solution and the supplied cost assumptions."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video AI Server Deploy"
+  short_description: "Deploy video inference on a Linux GPU server"
+  default_prompt: "Use $video-ai-server-deploy to deploy or diagnose this ComfyUI video stack after inspecting the selected Linux GPU server."

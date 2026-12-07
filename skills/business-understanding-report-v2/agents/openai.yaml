@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business Understanding Report"
+  short_description: "Analyze business operations from customer evidence"
+  default_prompt: "Use $business-understanding-report-v2 to analyze these customer materials and create 03-业务理解报告.md."
